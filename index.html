@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nyra Home Decor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #111;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') no-repeat center/cover;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .about {
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .service-box {
+            flex: 1 1 calc(25% - 20px);
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .service-box h3 {
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            text-align: center;
+            background: #111;
+            color: #fff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            color: #fff;
+        }
+
+        @media(max-width: 768px) {
+            .services {
+                flex-direction: column;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Nyra Home Decor</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Transforming Spaces Into Elegant Living</h2>
+</div>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        
+
+At Nyra Home Decor, we believe that every space tells a story. Our mission is to transform ordinary homes and commercial spaces into elegant, functional, and deeply personalized environments that reflect your style and vision.
+
+With a passion for design and a sharp eye for detail, we offer end-to-end interior solutions—from concept and planning to execution and styling. Along with our design services, we provide premium decor products including luxury wallpapers, high-quality flooring, bespoke furniture, and custom hardware.
+
+Whether it’s a modern home, a luxury residence, or a professional workspace, Nyra Home Decor is your one-stop destination for creating timeless and inspiring interiors.
+    </p>
+</section>
+
+<section id="services">
+    <h2 style="text-align:center; margin-bottom:30px;">Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Residential Interior Design</h3>
+            <p>We design stylish, comfortable, and personalized living spaces—from modern apartments to luxury homes—with complete planning, lighting, and furniture selection..</p>
+        </div>
+        <div class="service-box">
+            <h3>Commercial & Workspace Design</h3>
+            <p>We create functional and visually impressive workspaces, including offices, retail stores, and hospitality venues, designed to boost productivity and leave a lasting impression.</p>
+        </div>
+        <div class="service-box">
+            <h3>Wall Coverings & Flooring Solutions</h3>
+            <p>Premium wallpapers, 3D panels, textured paints, and high-quality flooring options like wooden, laminate, PVC, and luxury vinyl tiles.</p>
+        </div>
+        <div class="service-box">
+            <h3>Custom Furnishings & Hardware</h3>
+            <p>Bespoke furniture, curtains, blinds, and high-quality plywood, laminates, and hardware fittings tailored perfectly to your space</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: nyra@nyraahome.com</p>
+    <p>Phone: +91 9891414143</p>
+</section>
+
+<footer>
+    <p>© 2026 Nyra Home Decor. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
